@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<head>
+   <title>Bienvenido pe</title>
+</head>
+<body>
+    <h1>ola {{ contexto.nombre }}</h1>
+    {% for p in productos%}
+        <p>Producto: {{p.nombre}} - valor: {{ p.valor }}</p>
+    {% endfor %}
+</body>
+</html>

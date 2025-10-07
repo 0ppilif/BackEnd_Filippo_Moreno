@@ -1,0 +1,13 @@
+<h1>Productos</h1>
+<ul>
+  {% for p in productos %}
+    <li>{{ p.nombre }} - ${{ p.precio }}</li>
+  {% endfor %}
+</ul>
+
+<h2>Baratos</h2>
+<ul>
+  {% for p in baratos %}
+    <li>{{ p.nombre }} - ${{ p.precio }}</li>
+  {% endfor %}
+</ul>

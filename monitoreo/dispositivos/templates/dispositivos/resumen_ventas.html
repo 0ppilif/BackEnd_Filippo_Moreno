@@ -1,0 +1,9 @@
+<h1>Resumen de Ventas</h1>
+<p>Total ventas: ${{ total_ventas }}</p>
+
+<h2>Ventas por cliente</h2>
+<ul>
+  {% for c in clientes %}
+    <li>{{ c.nombre }} - {{ c.num_ventas }} ventas</li>
+  {% endfor %}
+</ul>
